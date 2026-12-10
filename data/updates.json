@@ -1,5 +1,5 @@
 {
-  "last_success_utc": "2026-12-09T11:34:58.516729+00:00",
+  "last_success_utc": "2026-12-10T03:13:44.696447+00:00",
   "items": [
     {
       "title": "詹景曦：没有人能完全准备好再开始 - 南京审计大学",
@@ -41,6 +41,13 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vbGx0bzljTFk0a09JRHl3TTNpdlJvMl9sXzFwRkRHVENkU2kyY0FtUVBDajh0dENJcVdIX182ZThWM21GLXFRV1JKengyMi04MWxELUM3TzY?oc=5",
       "published": "Wed, 26 Mar 2025 07:00:00 GMT",
       "publisher": "对外经济贸易大学新闻网",
+      "competition": "全国大学生统计建模大赛 报名"
+    },
+    {
+      "title": "湖南师大数学与统计学院：让“大先生”躬耕小讲台 - 新湖南",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ickZtNk5LVGF5LTVhcWpNQkFHODVqSmpYUlA5ZzMxVjRpeXA0OWkyUVA2MGNpS1VTX0FmUG81V2hQSTJ4aXprMHE5eEd1OEdOWElVY0FTNzJHcm5ZVUtZ?oc=5",
+      "published": "Wed, 24 Apr 2024 07:00:00 GMT",
+      "publisher": "新湖南",
       "competition": "全国大学生统计建模大赛 报名"
     },
     {
@@ -133,13 +140,6 @@
       "published": "Tue, 30 Dec 2025 08:00:00 GMT",
       "publisher": "人民网－湖北频道",
       "competition": "全国大学生数学建模竞赛 赛题"
-    },
-    {
-      "title": "中南民大20名学生标兵同场答辩，上演“最高级别凡尔赛” - 极目新闻",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tM04wMy0taDc2RlVXVjc3ZmFIN1F3UWRLcHpocVcxQzBRQnh0bWxWc3kxa3A0NGw0U1I1NlFXQXBYWVdpVW4xZkUxWklqY2hIcDl3a2dlV0NQeFk?oc=5",
-      "published": "Thu, 16 Feb 2023 08:00:00 GMT",
-      "publisher": "极目新闻",
-      "competition": "泰迪杯 数据挖掘 挑战赛"
     },
     {
       "title": "2018年国家奖学金获奖学生代表名录 - 人民网教育",
@@ -240,17 +240,17 @@
       "competition": "亚太地区大学生数学建模竞赛"
     },
     {
-      "title": "【数学与系统科学学院】数学建模启智 科创青春启航 - 武汉科技大学",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OQ3lVMHM5eGpqejZhbDRLYXIzMlByYTlpal9UWWFmeVZfaUVVZ1FIbGJSWXhkUFNhbGI3UmQ1ZmJ5XzAxMHNRN3gzdWt2Ty0xQmJrOWwybWk?oc=5",
-      "published": "Sun, 22 Nov 2026 11:53:30 GMT",
-      "publisher": "武汉科技大学",
-      "competition": "亚太地区大学生数学建模竞赛"
-    },
-    {
       "title": "2024—2025学年度本专科生国家奖学金获奖学生代表名录 - 人民日报",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzTlU2dTR5N0FPVDNqdGRXenVydklVUktDMTJycnRweHhSSm1ESmFQazY5Vk1VdElIeFYtTnJMUDRUZWREZkExMGc5eXV3bVFxYmd5LWdNS2Vwa0ZNU2hETDJGRlhRdGl4VEJXWktuWVAwcDBLNzhtdUFNVU9CRG8?oc=5",
       "published": "Mon, 04 May 2026 07:00:00 GMT",
       "publisher": "人民日报",
+      "competition": "亚太地区大学生数学建模竞赛"
+    },
+    {
+      "title": "喜获国奖！这些北京学子登上《人民日报》 - 京报网",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BVGlkQzRMUHlEOVE5RU5ibHNtTmRRdTc0cUV6Wnp6Rk9GQzVra0xodVVmTEwyRktUSWFfNHloT2ZYZzhhcmNvcHVYcF9QWllrLXRTWUVkV2JEdnFKOUE?oc=5",
+      "published": "Thu, 07 May 2026 07:00:00 GMT",
+      "publisher": "京报网",
       "competition": "亚太地区大学生数学建模竞赛"
     },
     {
@@ -282,10 +282,24 @@
       "competition": "亚太地区大学生数学建模竞赛"
     },
     {
+      "title": "四川25岁学霸郭杰离世！妈妈洗车20年供他读书，刚毕业就确诊重病 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NRl9YSlpwVDQwRTJXRFk3MXJzYU1rY1F4a3VqY0p2YnVkU2VHWGlrZ0hXM1Y5QjcyVHVyUFBLUmJQRlM2cVdwY3QxaElTcDh4S2Jj?oc=5",
+      "published": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "publisher": "Sohu",
+      "competition": "华数杯 数学建模"
+    },
+    {
       "title": "计算机与人工智能学院学子在第四届“华数杯”全国大学生数学建模竞赛取得佳绩 - 武汉纺织大学",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mR2RWQUNRUzdpOWQwY3dyOThfOEdLSjdjV0IyOERMY29Tc0lVN1ZSVmVZclNGMXNFZGFzT2x1bl9Ja1NRZkVjV2pCaTVfam1Pd3BOdUx3?oc=5",
       "published": "Thu, 31 Aug 2023 07:00:00 GMT",
       "publisher": "武汉纺织大学",
+      "competition": "华数杯 数学建模"
+    },
+    {
+      "title": "四川25岁学霸郭杰离世！妈妈洗车20年供他读书，刚毕业就确诊重病 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03enpLdlQzY2lXX21tSUppNnRBT3VtcVFqTEZVTXIxRVplMjdrNGUzMl91dTZ1RFZRcklpTWRDbld6Y3BnTVNtT1o5MGRiVVFUUWtN?oc=5",
+      "published": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "publisher": "Sohu",
       "competition": "华数杯 数学建模"
     },
     {
@@ -296,38 +310,24 @@
       "competition": "华数杯 数学建模"
     },
     {
-      "title": "[人民日报]2021—2022学年度本专科生国家奖学金获奖学生代表名录 - 中国海洋大学",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53NTZSWGk1SEV0aEFZcEtrV3ZFbVd2M1Zrd29VaS1sQkxqSElFQnoxSldnMkM1XzZzcFhpdlNiellEeEc0U0lja0pmRkU2RHI3NVhJN2ZvYkpXLVBpeC1hSDI3d3VreGIxVEE?oc=5",
-      "published": "Thu, 04 May 2023 07:00:00 GMT",
-      "publisher": "中国海洋大学",
+      "title": "万元奖励博士生 桃园精神传帮带——渭南桃园学校2016届学生王浩屹考取中国地质大学博士获桃园奖学金 - 华人头条",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DdEVHUzZCQS03NUktZnVwQUxIcG1fVnpPdTlGLUNSVXFyVW9TU1BCZnduRlJRNC0wbGoxOEplWjFONUVYcjdvazBiZE5nTjBhR3dWWjcxLXNsUkY1Q2c?oc=5",
+      "published": "Fri, 24 Jul 2026 07:00:00 GMT",
+      "publisher": "华人头条",
       "competition": "华数杯 数学建模"
     },
     {
-      "title": "校友故事| 曹锐： 双辅修+科研训练，助我通向全美一流金融博士之路| 新闻网 - 温州肯恩大学",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lQmx6T2xmYV9ydlJRUmMyNk1sYjFqemN5OXVlbTByNWdPSl9RNkJ1ZGljZjd0bG1sakYxeGdqV3JLS1VURENVclB6eUk3U3NKR09Z?oc=5",
-      "published": "Thu, 04 Jul 2024 07:00:00 GMT",
-      "publisher": "温州肯恩大学",
-      "competition": "华数杯 数学建模"
-    },
-    {
-      "title": "青春拥抱梦想 追光成长成才 2021-2022学年度北京市本专科生国家奖学金获奖学生风采录 - 京报网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGcjRqS3lvUG1EZTJUSDNCQld6UjJNX1BrOG83WXZycVBHLUthT1k0Y0pKOVJGMVNFeDY2NDFDSkxXZHhHNmZrc2lNR3pfZnllQ3p0TTBJMGVtY29QZUp1N0hyUUVUdWlCU2tNWGFlYUpHdw?oc=5",
-      "published": "Fri, 30 Dec 2022 08:00:00 GMT",
-      "publisher": "京报网",
-      "competition": "华数杯 数学建模"
+      "title": "管院学子荣获第四届中国研究生企业管理创新大赛全国一等奖 - 武汉纺织大学",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6OUNUWlVqa3dmLXVGV0gtdWNDa09WemtkS0Y0TndWd0g4WF9JUlUyYmFFQVdFcUI1eHNYWktlQ1lGWUZOR2pVZmNCbllMb0txWGVZb0tlbw?oc=5",
+      "published": "Wed, 09 Dec 2026 05:43:29 GMT",
+      "publisher": "武汉纺织大学",
+      "competition": "大学生 数据分析 实践赛"
     },
     {
       "title": "【2026赛事榜】（25）我校学子在第十一届全国大学生人力资源管理综合能力竞赛总决赛喜获双组别全国一等奖 - 西北农林科技大学",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzUFNzcFZVd3ZsWC1uajQtQmFoZTJoZWNvUmJabGZidUU1cFhLbjlFXzAtdzNfdHVVaGJueUM5em1kUzZ5T21vVVdTRWFYRmg2d19PU25STzQ4RzhRYTVZTmp4NmxxQ0dsV3RNT0hBU0VyaGJPc1Uw?oc=5",
       "published": "Fri, 20 Nov 2026 08:00:00 GMT",
       "publisher": "西北农林科技大学",
-      "competition": "大学生 数据分析 实践赛"
-    },
-    {
-      "title": "2026“理解当代中国”全国大学生外语能力大赛国赛开幕 - ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tUy05WjlURXBibUQ0cjd2ZmNnblRxcHdKVnk0TExZRGtPSXJWTE9MRnRsMEcxZDY2WWRVeU5NOTUwR0ZhTTBQNVJLU2tSdlhTbUpud05kcmRGbExMTXVmNQ?oc=5",
-      "published": "Sat, 21 Nov 2026 08:00:00 GMT",
-      "publisher": "ThePaper.cn",
       "competition": "大学生 数据分析 实践赛"
     },
     {
@@ -338,17 +338,17 @@
       "competition": "大学生 数据分析 实践赛"
     },
     {
+      "title": "2026“理解当代中国”全国大学生外语能力大赛国赛开幕 - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tUy05WjlURXBibUQ0cjd2ZmNnblRxcHdKVnk0TExZRGtPSXJWTE9MRnRsMEcxZDY2WWRVeU5NOTUwR0ZhTTBQNVJLU2tSdlhTbUpud05kcmRGbExMTXVmNQ?oc=5",
+      "published": "Sat, 21 Nov 2026 08:00:00 GMT",
+      "publisher": "ThePaper.cn",
+      "competition": "大学生 数据分析 实践赛"
+    },
+    {
       "title": "全国大学生计算机设计大赛首场决赛在东华大学落幕 - 上海新闻",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41VWV4dE0ySWpodVJMUllpa0Frdkh5YkhPQm41b2o4bFFRbGZMd0t6d3dCNjF6ek5LYlZqMWN3d2FSSlhWczZmdWo5S2N3M3lNT0RSMWFVVmVZaHNWY05GUFRSWjd4YzgwRlA4MQ?oc=5",
       "published": "Sun, 26 Jul 2026 07:00:00 GMT",
       "publisher": "上海新闻",
-      "competition": "大学生 数据分析 实践赛"
-    },
-    {
-      "title": "人工智能与数据科学学院在第19届中国大学生计算机设计大赛获四项国家级奖项 - 对外经济贸易大学新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10VDk3eGJrcUFhMWMybVBvQ29DbC1FczZUV1dLa1FvaEFpcHRDSlBIcUVKXzhQcDdxZF9HT0E4c1VzRm4ycVZNanY2aGVFNTgzaVY5NHpzWno?oc=5",
-      "published": "Mon, 26 Oct 2026 07:00:00 GMT",
-      "publisher": "对外经济贸易大学新闻网",
       "competition": "大学生 数据分析 实践赛"
     }
   ],
