@@ -1,5 +1,5 @@
 {
-  "last_success_utc": "2026-12-24T23:01:26.664443+00:00",
+  "last_success_utc": "2026-12-25T06:16:03.829436+00:00",
   "items": [
     {
       "title": "我校学子在第十届全国大学生统计建模大赛斩获佳绩 - 厦门大学新闻网",
@@ -13,6 +13,13 @@
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51ZnYzdnFCaTJxRUh3aFhrZEFRNFIycm1nblJodk5LWFpiSWo5dF9CdjNieVFGV3lEN0l3YXdMUVB2WUF0UzlBS2d1a1duUF9naFlQaE53a1N0SGZBLVZIWGN3?oc=5",
       "published": "Thu, 15 May 2025 07:00:00 GMT",
       "publisher": "新京报",
+      "competition": "全国大学生统计建模大赛 报名"
+    },
+    {
+      "title": "云大学子在2025年全国大学生数学建模竞赛中获佳绩 - 云南大学新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91c29mX1d6blNuZ2ZuNXctdTkzMEdFdG40Nmx5WlJLSVJ5aG9IZnZJR0xJUlNSS29kMWRTNnJ2aXNDSzl3bDBINEk0ektELW5vWk5qSHA2aEdMQQ?oc=5",
+      "published": "Tue, 20 Jan 2026 08:00:00 GMT",
+      "publisher": "云南大学新闻网",
       "competition": "全国大学生统计建模大赛 报名"
     },
     {
@@ -34,6 +41,13 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZLW1ERV9GbDNyV2NNUE0ydkltTEQ5T2lqMnJBWkRNUUo3R21WWnhEXzRnYWYtUHRFcXlMYWEzeEluVXZ1SnBQNEZtR3BVUE1sVEtFUG9Wcm11cFprWlZINkRtR2JiZw?oc=5",
       "published": "Fri, 27 Dec 2024 08:00:00 GMT",
       "publisher": "三秦网",
+      "competition": "全国大学生统计建模大赛 报名"
+    },
+    {
+      "title": "复旦学子，国赛捧杯！ - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oX1p2cWo0WXlodUV3NWNDblJGeXVBWk1BXzM1SUtPYmhBLVNpNTY2eGhFVGhicjVuSDhYLTJTVWs0bDZZeVlCOVB0WHgzLTBTdk55QUdCNFBQQzVWenVSYg?oc=5",
+      "published": "Sun, 10 Dec 2023 08:00:00 GMT",
+      "publisher": "ThePaper.cn",
       "competition": "全国大学生统计建模大赛 报名"
     },
     {
@@ -65,17 +79,17 @@
       "competition": "全国大学生市场调查与分析大赛 报名"
     },
     {
-      "title": "华东师大本科生在全国大学生市场调查与分析大赛中勇创佳绩 - 华东师范大学",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fbnZDZEp6cUZRaG0ySy1sWk43RXBFRmtmT09iZVlNMEYxYnFuQnhsX1FaY21VOS1rX2NlaDZEb0wyOG95SWU2SkRjeEVLU1ctaV8zSnh3?oc=5",
-      "published": "Thu, 09 Jun 2022 07:00:00 GMT",
-      "publisher": "华东师范大学",
-      "competition": "全国大学生市场调查与分析大赛 报名"
-    },
-    {
       "title": "交大学子在“正大杯”第十二届全国大学生市场调查与分析大赛中勇创佳绩 - 上海交通大学 新闻网",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kSTBWbHluYWdDdkpqSVQ1Vkw2dUNRRmwwOHdlVlhFN2lLUHpsMlR3VVh4R2NtQVBLdlFiT0tPRkdrbi1Yamd0YWF2NjdBZVIzeFRhMFBQX05HWVBVaXU4?oc=5",
       "published": "Mon, 30 May 2022 07:00:00 GMT",
       "publisher": "上海交通大学 新闻网",
+      "competition": "全国大学生市场调查与分析大赛 报名"
+    },
+    {
+      "title": "华东师大本科生在全国大学生市场调查与分析大赛中勇创佳绩 - 华东师范大学",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fbnZDZEp6cUZRaG0ySy1sWk43RXBFRmtmT09iZVlNMEYxYnFuQnhsX1FaY21VOS1rX2NlaDZEb0wyOG95SWU2SkRjeEVLU1ctaV8zSnh3?oc=5",
+      "published": "Thu, 09 Jun 2022 07:00:00 GMT",
+      "publisher": "华东师范大学",
       "competition": "全国大学生市场调查与分析大赛 报名"
     },
     {
@@ -84,6 +98,55 @@
       "published": "Thu, 08 May 2025 07:00:00 GMT",
       "publisher": "人民网贵州",
       "competition": "全国大学生市场调查与分析大赛 报名"
+    },
+    {
+      "title": "西安铁路职业技术学院：以四递进全员建模推动“专思创”融合 - 中国教育新闻网",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQbHJpYlh4U3VnaDBxY3RPQi1qUFZWVTVMaTJpSm5KUjd4RDd4Qi1FTVVVNEFpNmZLX1dYYlNIbVlKS2xyRzY3U00zXzJsWlhSaGFWUmtiZXJ6dFVnbkhGUFJldjJTWDFKazBDNDB3bEZ4VjAwN2p6Sg?oc=5",
+      "published": "Thu, 24 Dec 2026 14:03:04 GMT",
+      "publisher": "中国教育新闻网",
+      "competition": "全国大学生数学建模竞赛 赛题"
+    },
+    {
+      "title": "2026年全国大学生数学建模竞赛颁奖典礼在珠海举行，北师港浸大问鼎“高教社杯” - 珠海网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03N0pIZFFKZ1lncHpjQkFlcEtLMVRFcTFPdnpxY3ZHbGVIT0tWbU9qdkFMek9WRklRZ2YyRFJsNmNKa3NDMXFwdFBYdUxUbkgzWDR1MmJMbm4xeklsUzJpNmhWbndCYVkweGo2Rkx6eTJxRlpzRkM0?oc=5",
+      "published": "Sun, 13 Dec 2026 08:00:00 GMT",
+      "publisher": "珠海网",
+      "competition": "全国大学生数学建模竞赛 赛题"
+    },
+    {
+      "title": "同济学子斩获“高教社杯”全国大学生数学建模竞赛全国一等奖4项 - 同济大学新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tby1fejJQb3VVeHJIQ0JHdmxmMld1YWY0bUM0dkU3ZVN1NUxqSEJrdE03RXl3T2RTN2U1OWIwSkFSRUhuVHJxcDZEWmVMUTRUTkxVTkI1a2dYQQ?oc=5",
+      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "publisher": "同济大学新闻网",
+      "competition": "全国大学生数学建模竞赛 赛题"
+    },
+    {
+      "title": "湖北文理学院理工学院学子在全国大学生数学建模竞赛中实现省级奖项新突破 - 中国日报网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FOVIyTHNMdHhwcHpLbTZaWGVRdy1RaDJfOVE3LWpKdVNEOV9XN201bEpoTllqWlktMlpQYWVrTHREWFJNWW0xMHJya3JCcDlZMzloNl9wVUhsOVVscHhhODFHNHpIVVpsM3FiSG91VDJOcW00MlQ5dFA2MlM?oc=5",
+      "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "publisher": "中国日报网",
+      "competition": "全国大学生数学建模竞赛 赛题"
+    },
+    {
+      "title": "全国大学生数模大赛一等奖得主：上大学了发现自己是数学尖子生 - 腾讯新闻",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SaXI0ejVsUEJ5bG1OaDh0TkdmT3VVMHdpeDJCTWFVQ0t6OWJTc2RGMlRHc0NFN3VQNXhTN2JhdzNxdFh4azNrdlgtZU1ncHdmVnduUnB3?oc=5",
+      "published": "Mon, 21 Dec 2026 14:48:28 GMT",
+      "publisher": "腾讯新闻",
+      "competition": "全国大学生数学建模竞赛 赛题"
+    },
+    {
+      "title": "2026高教社杯全国大学生数学建模竞赛颁奖典礼在北师香港浸会大学举行 - 中国教育在线",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tRnVJVDViakp3ZzAxdUs4YWpmRkNPY214MmlFRTZKdWlrb2lyWkJMUXNFdXRNeE5oaVZvNDRhQUJ6bFA2aS1fel9xT2ZTem5lXzhUOVJjazlQVW5JTlhhOUpWMDFPcElpZGJCbA?oc=5",
+      "published": "Mon, 14 Dec 2026 02:26:00 GMT",
+      "publisher": "中国教育在线",
+      "competition": "全国大学生数学建模竞赛 赛题"
+    },
+    {
+      "title": "全国大学生数学建模竞赛山东赛区二等奖、三等奖！ - 京报网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBob1FOS00zWVFYWEN0eWVsdHBuLU9Fb3BydHRDZWx4ZFNweHNOTHQ0ZkpRbTM5dVZyVVUxLThPM2hUQy1VU2dXZW5QdTk0Xzdnb3VnQkxpMkZGUTNkelNOLWZncmFHdkd2Mi1ldkloT3pUQQ?oc=5",
+      "published": "Sat, 05 Dec 2026 08:00:00 GMT",
+      "publisher": "京报网",
+      "competition": "全国大学生数学建模竞赛 赛题"
     },
     {
       "title": "2018年国家奖学金获奖学生代表名录 - 人民网教育",
@@ -107,59 +170,150 @@
       "competition": "泰迪杯 数据挖掘 挑战赛"
     },
     {
-      "title": "河南两大专业集群探索复合型应用型人才培养路径 - 中青在线",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnZ1A1TlA0ZzVVODNEU0RlamJvOUpiQUhpSl9WY1hhUlFrZzVPcy15ZkFoYVhnUlpITHd1R05uaHZQT0VzSGplUXpzc3d2WmlJNHM4?oc=5",
-      "published": "Wed, 23 Dec 2026 05:33:49 GMT",
-      "publisher": "中青在线",
-      "competition": "亚太地区大学生数学建模竞赛"
+      "title": "浦江国际学院学子在2026美国大学生数学建模竞赛中荣获多个奖项 - 上海交通大学 新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4LWxpN1ZVdzBpWDMyQ0Jza0szdk9DSEE3TkxLTU1md0JwRWFleDJCRE5XbHpBR2M0aEhWeDBhZWFWVlBrRjEwcmFxUWRWVjBiMkprclFIOWh0dEk5UWZv?oc=5",
+      "published": "Wed, 03 Jun 2026 07:00:00 GMT",
+      "publisher": "上海交通大学 新闻网",
+      "competition": "美国大学生数学建模竞赛 MCM ICM"
     },
     {
-      "title": "联合国附属空间科技教育亚太区域中心（中国）理事会第七次会议在北航召开 - 北航新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5BUFVmN08xeE9mS1hPMENLMjFXRDVIVHhCT0pobnA1NWF4UF9HQ19wUmQtVExydjVUWGc5REhCdkt6QzJGanpsOGY3UnBwdlp1YUZWRlZRQQ?oc=5",
-      "published": "Mon, 07 Dec 2026 03:04:38 GMT",
-      "publisher": "北航新闻网",
-      "competition": "亚太地区大学生数学建模竞赛"
+      "title": "全球并列第二！西安交大在2025年美国大学生数学建模竞赛中获得佳绩 - 西安交通大学新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TNTZLVlNwUVhZbjA4clR2Q0laZjRXTlM4TDZ5SWF3U0I3dU5meWh3WENjQ3Y3dGdZWGZFUUVtbHFsb2hqS3RvTGRCdVBmbTI4QjU2bTNnMVk?oc=5",
+      "published": "Sun, 04 May 2025 07:00:00 GMT",
+      "publisher": "西安交通大学新闻网",
+      "competition": "美国大学生数学建模竞赛 MCM ICM"
+    },
+    {
+      "title": "我校在2022年美国大学生数学建模竞赛和交叉学科建模竞赛（MCM/ICM）中喜获佳绩 - 华南师范大学新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1BQ3hEX2l0b212cm9lc05BZWlCSW9mRnpfdmlidjZzazN2cjlxY0JWdllZNUIxWU9nQ0g2b0JDbWJZbkFa?oc=5",
+      "published": "Mon, 09 May 2022 07:00:00 GMT",
+      "publisher": "华南师范大学新闻网",
+      "competition": "美国大学生数学建模竞赛 MCM ICM"
+    },
+    {
+      "title": "我校学子在2021年美国（国际）大学生数学建模竞赛(MCM/ICM) 取得优秀成绩 - 钟声网",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRNEZpNDNRaXF4UXo1SmJJdFdXNGVBaVA4amFiVTE3MnRSSWFzcTBZcmxXN0taMXduV1c4Zm9nTHdKXzhEYkp2am8tS0NCSjBtTHZ6a2wzRlJ0NzFIczlNZQ?oc=5",
+      "published": "Mon, 26 Apr 2021 07:00:00 GMT",
+      "publisher": "钟声网",
+      "competition": "美国大学生数学建模竞赛 MCM ICM"
+    },
+    {
+      "title": "华东师大本科生在美国大学生数学建模竞赛中夺得最高奖 - 华东师范大学",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5US3dNRmpkcDM5ZXFPU0lxZ1JfU1ZnY0lOQ2NfTnhleXFSVTBCS213dk82bllDRi1wWUdPTWFYSThrUXZCSVVNeDRaV2lTSV9paHZ1M2xn?oc=5",
+      "published": "Wed, 08 May 2024 07:00:00 GMT",
+      "publisher": "华东师范大学",
+      "competition": "美国大学生数学建模竞赛 MCM ICM"
+    },
+    {
+      "title": "我校在2025年美国大学生数学建模竞赛中获3项最高奖及2项冠名奖 - 电子科技大学",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WSm1qSVNtdENQMW5JYVVURTg0S0c1SEdROFlpU1h6dTJKaGM5eFpvNU5hMXJEaDdoUDljamM4VmZfMEFxcEw4STlmclJvX3Z0OFBZa19xM3c?oc=5",
+      "published": "Sun, 30 Nov 2025 12:25:17 GMT",
+      "publisher": "电子科技大学",
+      "competition": "美国大学生数学建模竞赛 MCM ICM"
+    },
+    {
+      "title": "西浦学子在2016美国大学生数学建模竞赛中创本校历史最佳成绩- Xi'an Jiaotong-Liverpool University - 西交利物浦大学",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOdGxyUk52RHZmLUpPSE1VczlVNThBZzZhNm52VU5qNE1keG1US0RSSWMyTzg0ckFINVEwTC1DdVhjdkNoeVZvOVBkVWZFS21pWVNSNU1XQjJUekxCZU01RnVhVEIxN1FFam02M0lyZHM3Sk5UUHROV0xyaDNUREdaeU13SDNUek9Cb0pVdjlsSUlTU0FPaVlncENmV3RzelJtTUlWNzJ5NmtvZmhYYkZhalVLTHNKam5NVmoyeHM1Zy1vVHd5QV9RNGlSc2FtTlV0azZIdmdzTWJTMUNLLTVmUWVibkw5S3R5U0Q1U2FsWXJkeFZsZVkxSDNNRGdkandqQkR1SU1EbDQwWGdtOWx1cVItanJhWktGZzVYd2xkRE1TWkhNcFI3amFRMzN5aWUzcGdab0dpYm1GQ2tGNjVVQjUzcjg4SDV4eF9yWXlxWTJpUzl1?oc=5",
+      "published": "Thu, 12 May 2016 07:00:00 GMT",
+      "publisher": "西交利物浦大学",
+      "competition": "美国大学生数学建模竞赛 MCM ICM"
+    },
+    {
+      "title": "湖汽学子在2026年全国大学生数学建模竞赛中获佳绩 - 湖南红网",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10cHhlTEpUMndpdkNEX0VzdlpYQXhka1I1TzllTGpaMW1Sa1BqZFVaSFAwWnZfclNQeU83WFFmeVk1aUtIUHBQVXFyS3hjN1l5N21wclNjMENycjE1S2tLRExn?oc=5",
+      "published": "Mon, 14 Dec 2026 08:16:05 GMT",
+      "publisher": "湖南红网",
+      "competition": "数维杯 数学建模"
+    },
+    {
+      "title": "蚌埠学院学子收获“数维杯”数学建模赛国奖全覆盖 - 中国网教育",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxNkxCZzdnTzlLa0lCNHA1VFBqQ2FKTHZULVlkZU5FWXJqdl9LSVRQSWUyMWZNS2FhOVo5dkJnaElLN0JvQWRGbW14MmViYnZjaXBKYkNQb3ZDZTBFR3VwZUhKNHBGOE1Kcmc?oc=5",
+      "published": "Mon, 04 Aug 2025 07:00:00 GMT",
+      "publisher": "中国网教育",
+      "competition": "数维杯 数学建模"
+    },
+    {
+      "title": "专注金融领域复合型人才培养 西交利物浦大学金融数学硕士专业获金融风险管理师（FRM）认证 - 西交利物浦大学",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT1lJWi1FeUh3c3NvTVViYkdsZnl6WXJiRWJBR3BoUEItY1RXbmtjX1pfcmhZMkVlV3IwdjJRT3ZCa0k5NUpZbHZTMUdPWGRRZE9jVm1NcmwzT3VJVENCbk1BdkFEZ1MyQ0J0THZKanczNFpsZURFRjVOaXJqeElvY09LbHp1dnRWSzZnVmoxQQ?oc=5",
+      "published": "Mon, 04 Nov 2024 08:00:00 GMT",
+      "publisher": "西交利物浦大学",
+      "competition": "数维杯 数学建模"
+    },
+    {
+      "title": "奋斗书写青春！这位逆袭学霸说：自己的明天要比今天更棒！ - 腾讯云",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90MDJ6X0pubmJsNWsyR3NDa3AyRkk0UjVyZ051bWN6VmZvZzF1U3N4cENHY0IyalFpWElCUHAycWZFRkpRMVF2cEZlNTZPbUlqdThMdVpJc3JvRVU?oc=5",
+      "published": "Mon, 25 Jan 2021 08:00:00 GMT",
+      "publisher": "腾讯云",
+      "competition": "数维杯 数学建模"
+    },
+    {
+      "title": "独行快，众行远！这间宿舍的4位女孩，在不同赛道奔跑，全员深造 - QQ News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOcFhkN0lfWHFPZEhnZzBpQV85UGx4LXltVlk2cE5OcW45clFPVlNBQWI3ZWFkU1k4M0xQMm41clRUX2FwRlc2bVhycEdOQVloSDc3U2VB?oc=5",
+      "published": "Sat, 02 Aug 2025 07:00:00 GMT",
+      "publisher": "QQ News",
+      "competition": "数维杯 数学建模"
     },
     {
       "title": "2024—2025学年度本专科生国家奖学金获奖学生代表名录 - 人民日报",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzTlU2dTR5N0FPVDNqdGRXenVydklVUktDMTJycnRweHhSSm1ESmFQazY5Vk1VdElIeFYtTnJMUDRUZWREZkExMGc5eXV3bVFxYmd5LWdNS2Vwa0ZNU2hETDJGRlhRdGl4VEJXWktuWVAwcDBLNzhtdUFNVU9CRG8?oc=5",
       "published": "Mon, 04 May 2026 07:00:00 GMT",
       "publisher": "人民日报",
-      "competition": "亚太地区大学生数学建模竞赛"
+      "competition": "华数杯 数学建模"
     },
     {
-      "title": "自动化科学与电气工程学院学生会、研究生会新任骨干第一次全体大会暨“驭航计划”培训会举行 - 北航新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hZC12b3IzSjNQNTl0dW5adzB4aThaaDZzN1dMNDJGQXFqbTlZWExNbTU3OUpwd2tEOHBaWUNwTDZWcnlZYTY4MXhwU2QzYkpRTDd3cVc1QQ?oc=5",
-      "published": "Mon, 07 Dec 2026 06:44:56 GMT",
-      "publisher": "北航新闻网",
-      "competition": "亚太地区大学生数学建模竞赛"
+      "title": "四川25岁学霸郭杰离世！妈妈洗车20年供他读书，刚毕业就确诊重病 - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NRl9YSlpwVDQwRTJXRFk3MXJzYU1rY1F4a3VqY0p2YnVkU2VHWGlrZ0hXM1Y5QjcyVHVyUFBLUmJQRlM2cVdwY3QxaElTcDh4S2Jj?oc=5",
+      "published": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "publisher": "搜狐网",
+      "competition": "华数杯 数学建模"
     },
     {
-      "title": "西安石油大学学子获评2023-2024年度“中国大学生自强之星” - 人民日报-有品质的新闻",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kTXJhbWp1NVkwOEhidEZ5VS1yc2xHejU0ZnVfc3ktcUJsdjhyQzV2TkpWYWxEcEFvbGlqYVg2cWhEaGRlYXBTaWRSc0poLXVOVUtEZW5rSURjTnRr?oc=5",
-      "published": "Sun, 16 Feb 2025 08:00:00 GMT",
-      "publisher": "人民日报-有品质的新闻",
-      "competition": "亚太地区大学生数学建模竞赛"
+      "title": "优秀×18！南航本科生最高荣誉揭晓 - 腾讯新闻",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QMk5XWkFFWWJVdGREbWxoc2xmbW1ZcTRWVkFLTlZVVTFwNmpjSjNpbmJkU0psWmI0RWRTR0VsUFNETVF5XzRwbVdSVHFqQU5XaUU3OTBR?oc=5",
+      "published": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "publisher": "腾讯新闻",
+      "competition": "华数杯 数学建模"
     },
     {
-      "title": "国科大本科生再获数学建模竞赛全国一等奖 - 中国科学院大学",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvbXpTb19yMlo1b3V2YWF5NGNxV0hhXzd1bnRfajRicHJSLWdiRnFSNHZfLWNLYWJSVHh6elI0bFU5OF9iRDBvbXh0WVlWMGJ4N3dtaExTeFN4ZG8wU3RDRTQ3YlloWWJINE1SX3dTbGs5aEU?oc=5",
-      "published": "Sat, 10 Feb 2024 12:41:12 GMT",
-      "publisher": "中国科学院大学",
-      "competition": "亚太地区大学生数学建模竞赛"
+      "title": "计算机与人工智能学院学子在第四届“华数杯”全国大学生数学建模竞赛取得佳绩 - 武汉纺织大学",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mR2RWQUNRUzdpOWQwY3dyOThfOEdLSjdjV0IyOERMY29Tc0lVN1ZSVmVZclNGMXNFZGFzT2x1bl9Ja1NRZkVjV2pCaTVfam1Pd3BOdUx3?oc=5",
+      "published": "Thu, 31 Aug 2023 07:00:00 GMT",
+      "publisher": "武汉纺织大学",
+      "competition": "华数杯 数学建模"
+    },
+    {
+      "title": "万元奖励博士生桃园精神传帮带——渭南桃园学校2016届学生王浩屹考取中国地质大学博士获桃园奖学金 - 华人头条",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTW1lV2h6SDc3MW9UZm82Vlgtc083TnZ5Z2ZRMDh4MGpEVUxQM1hvN1o4MXFHbVd0Q0RORDlMekFZUUMxbjByS2o4Znp3bUJmb1l4ZHBGWEw3WXVRYkxDLXQ0aHVOTTd0N0xkQ3dOU2U1LTZUSmVDRi1CWnRIbTctdWlFNUxPNTBP?oc=5",
+      "published": "Wed, 26 Aug 2026 20:38:09 GMT",
+      "publisher": "华人头条",
+      "competition": "华数杯 数学建模"
     },
     {
       "title": "祝贺！他们是本专科生国家奖学金获奖学生代表 - 新华网",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZnQyMUNOamVPTHBaaWg1RDRVbkw1a1Z2aThjMlVaWTFGYVppQlE2bmJmSEpESHdJaW5PdHQyNVBBM3oyUXJhamI1LTlSZFl0LVNmUVlPcnJrX0pDLVpuUG44N0Z0Z3NqVXBoMVlCaHZ5ZG95RFptaDh1VFpuRFFrMHpfcVE?oc=5",
       "published": "Mon, 06 May 2024 07:00:00 GMT",
       "publisher": "新华网",
-      "competition": "亚太地区大学生数学建模竞赛"
+      "competition": "华数杯 数学建模"
+    },
+    {
+      "title": "四川25岁学霸郭杰离世！妈妈洗车20年供他读书，刚毕业就确诊重病 - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03enpLdlQzY2lXX21tSUppNnRBT3VtcVFqTEZVTXIxRVplMjdrNGUzMl91dTZ1RFZRcklpTWRDbld6Y3BnTVNtT1o5MGRiVVFUUWtN?oc=5",
+      "published": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "publisher": "搜狐网",
+      "competition": "华数杯 数学建模"
     },
     {
       "title": "全国大学生企业数字化管理创新大赛总决赛在校举办 - 上海立信会计金融学院",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5YUt5cnJINlQ0MTU2VVJLYVl3SllzTzI1OHFKODJCWVlTaEIwREpHSkVZd0pwVmdRdU5WVTZaTUxES052dU9TdHN2ZWl5U1FUMm93?oc=5",
       "published": "Tue, 22 Dec 2026 07:16:13 GMT",
       "publisher": "上海立信会计金融学院",
+      "competition": "大学生 数据分析 实践赛"
+    },
+    {
+      "title": "“AI 赋能・精细管理” 辅导员工作室作品斩获全国大学生数字媒体科技作品及创意竞赛国赛三等奖 - 中国石油大学（华东）",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE16TTJlMW5GQXhjNWZ2TjBsbEhPeHhsbU9STWxzU2tiVmp3RUNaMy01TUllWWFBS3g1NWRESjRlaXFBclNXU2c3N1hUTjl5ajNwZnpkdlk4OA?oc=5",
+      "published": "Mon, 21 Dec 2026 03:14:14 GMT",
+      "publisher": "中国石油大学（华东）",
       "competition": "大学生 数据分析 实践赛"
     },
     {
@@ -177,13 +331,6 @@
       "competition": "大学生 数据分析 实践赛"
     },
     {
-      "title": "人工智能与数据科学学院在第19届中国大学生计算机设计大赛获四项国家级奖项 - 对外经济贸易大学新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10VDk3eGJrcUFhMWMybVBvQ29DbC1FczZUV1dLa1FvaEFpcHRDSlBIcUVKXzhQcDdxZF9HT0E4c1VzRm4ycVZNanY2aGVFNTgzaVY5NHpzWno?oc=5",
-      "published": "Mon, 26 Oct 2026 07:00:00 GMT",
-      "publisher": "对外经济贸易大学新闻网",
-      "competition": "大学生 数据分析 实践赛"
-    },
-    {
       "title": "北京大学超算队荣获2026年ISC国际大学生超级计算机竞赛线上赛冠军 - 北京大学新闻网",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16aWN2VE94NU5rRllaOUR0dkQxcWZjeEZZWGRITlk5Q25sSlBwTUVDMVdnS3QzWDFBTzFtNE9uSnAyZHZMQnhadklLRnloN3NQcUphLWFtYTJrNGQ4MmFiZG1IRHJQcEhrdThvU0RUa29neUk?oc=5",
       "published": "Tue, 30 Jun 2026 07:00:00 GMT",
@@ -193,19 +340,7 @@
   ],
   "failed_queries": [
     {
-      "query": "全国大学生数学建模竞赛 赛题",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "美国大学生数学建模竞赛 MCM ICM",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "数维杯 数学建模",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "华数杯 数学建模",
+      "query": "亚太地区大学生数学建模竞赛",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
