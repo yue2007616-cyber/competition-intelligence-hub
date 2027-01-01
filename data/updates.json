@@ -1,5 +1,5 @@
 {
-  "last_success_utc": "2027-01-01T07:04:52.129534+00:00",
+  "last_success_utc": "2027-01-01T19:56:43.926360+00:00",
   "items": [
     {
       "title": "我校学子在第十届全国大学生统计建模大赛斩获佳绩 - 厦门大学新闻网",
@@ -13,6 +13,13 @@
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51ZnYzdnFCaTJxRUh3aFhrZEFRNFIycm1nblJodk5LWFpiSWo5dF9CdjNieVFGV3lEN0l3YXdMUVB2WUF0UzlBS2d1a1duUF9naFlQaE53a1N0SGZBLVZIWGN3?oc=5",
       "published": "Thu, 15 May 2025 07:00:00 GMT",
       "publisher": "新京报",
+      "competition": "全国大学生统计建模大赛 报名"
+    },
+    {
+      "title": "云大学子在2025年全国大学生数学建模竞赛中获佳绩 - 云南大学新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91c29mX1d6blNuZ2ZuNXctdTkzMEdFdG40Nmx5WlJLSVJ5aG9IZnZJR0xJUlNSS29kMWRTNnJ2aXNDSzl3bDBINEk0ektELW5vWk5qSHA2aEdMQQ?oc=5",
+      "published": "Tue, 20 Jan 2026 08:00:00 GMT",
+      "publisher": "云南大学新闻网",
       "competition": "全国大学生统计建模大赛 报名"
     },
     {
@@ -156,13 +163,6 @@
       "competition": "泰迪杯 数据挖掘 挑战赛"
     },
     {
-      "title": "同济大学国豪书院本科生斩获美国大学生数学建模竞赛最高奖项 - 同济大学新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJMTBJMzljX3ZyRXhnTUNpTGR2SlI0ZHpIN21JM09qN2N2LTd6YnYtSEtMZ041MUlJeTNSS1d1Q0VLSTExUHhGRVB3OFFXbzRNRDN1bnpnZUlUUQ?oc=5",
-      "published": "Tue, 19 May 2026 07:00:00 GMT",
-      "publisher": "同济大学新闻网",
-      "competition": "美国大学生数学建模竞赛 MCM ICM"
-    },
-    {
       "title": "浦江国际学院学子在2026美国大学生数学建模竞赛中荣获多个奖项 - 上海交通大学 新闻网",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4LWxpN1ZVdzBpWDMyQ0Jza0szdk9DSEE3TkxLTU1md0JwRWFleDJCRE5XbHpBR2M0aEhWeDBhZWFWVlBrRjEwcmFxUWRWVjBiMkprclFIOWh0dEk5UWZv?oc=5",
       "published": "Wed, 03 Jun 2026 07:00:00 GMT",
@@ -184,13 +184,6 @@
       "competition": "美国大学生数学建模竞赛 MCM ICM"
     },
     {
-      "title": "华东师大本科生在美国大学生数学建模竞赛中夺得最高奖 - 华东师范大学",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5US3dNRmpkcDM5ZXFPU0lxZ1JfU1ZnY0lOQ2NfTnhleXFSVTBCS213dk82bllDRi1wWUdPTWFYSThrUXZCSVVNeDRaV2lTSV9paHZ1M2xn?oc=5",
-      "published": "Wed, 08 May 2024 07:00:00 GMT",
-      "publisher": "华东师范大学",
-      "competition": "美国大学生数学建模竞赛 MCM ICM"
-    },
-    {
       "title": "我校在2025年美国大学生数学建模竞赛中获3项最高奖及2项冠名奖 - 电子科技大学",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WSm1qSVNtdENQMW5JYVVURTg0S0c1SEdROFlpU1h6dTJKaGM5eFpvNU5hMXJEaDdoUDljamM4VmZfMEFxcEw4STlmclJvX3Z0OFBZa19xM3c?oc=5",
       "published": "Sun, 30 Nov 2025 12:25:17 GMT",
@@ -198,10 +191,24 @@
       "competition": "美国大学生数学建模竞赛 MCM ICM"
     },
     {
+      "title": "华东师大本科生在美国大学生数学建模竞赛中夺得最高奖 - 华东师范大学",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5US3dNRmpkcDM5ZXFPU0lxZ1JfU1ZnY0lOQ2NfTnhleXFSVTBCS213dk82bllDRi1wWUdPTWFYSThrUXZCSVVNeDRaV2lTSV9paHZ1M2xn?oc=5",
+      "published": "Wed, 08 May 2024 07:00:00 GMT",
+      "publisher": "华东师范大学",
+      "competition": "美国大学生数学建模竞赛 MCM ICM"
+    },
+    {
       "title": "昆杜学子在2020美国大学生数学建模竞赛中取得佳绩- News - Duke Kunshan University",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMHQwSk5MZ2xabFIwV2prbTl0ejE3MFlpU0NOUDdqaWlFMDRQdVdyNXc0M2JyYnBTWHg3Z2RudDJmU1JvWl9IblBUS1k1MDdMWk5pMW1ELWk4YzJHS0Ruc3JNVU1YM0hnVzZYX3Q1dld4NzRHNFdJU0pERHRSSzI3QXpRSkxKSF9WMjM0dnFwZmpodGhlaDVWS0N3U0ZTLXN1UmxBSA?oc=5",
       "published": "Wed, 13 May 2020 07:00:00 GMT",
       "publisher": "Duke Kunshan University",
+      "competition": "美国大学生数学建模竞赛 MCM ICM"
+    },
+    {
+      "title": "西浦学子首次斩获美国大学生建模竞赛特等奖- Xi'an Jiaotong-Liverpool University - 西交利物浦大学",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93VzBCNmxKSXd6ZzhOem94SmFwazNCRDR5MTdJejdtbjV5a2hTRUFkbXNlbXd3NGRxLTBJNXNKSzFsRDVqZWpVUE1UWVdjaW5veUp1UGM0U1F6Y1A5YlhpNGVUd18?oc=5",
+      "published": "Mon, 06 May 2019 07:00:00 GMT",
+      "publisher": "西交利物浦大学",
       "competition": "美国大学生数学建模竞赛 MCM ICM"
     },
     {
@@ -248,7 +255,7 @@
     },
     {
       "title": "2024—2025学年度本专科生国家奖学金获奖学生代表名录 - 人民日报",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pbW1uWUctN0xaOVJmVkwxeVFpUnd5UlJ1UkM2M282U2Z6UXZMNi1MeTFvdjdGUjhtZHk3S3piTWJrcmJNZ2NiNlo5SVBPOWhDRjlhUGtYQS1Cb3ZTMVJUZkNmaURxZ2lIdElUVi1wcVgycmM4UXpHX2gtT0JSWTg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzTlU2dTR5N0FPVDNqdGRXenVydklVUktDMTJycnRweHhSSm1ESmFQazY5Vk1VdElIeFYtTnJMUDRUZWREZkExMGc5eXV3bVFxYmd5LWdNS2Vwa0ZNU2hETDJGRlhRdGl4VEJXWktuWVAwcDBLNzhtdUFNVU9CRG8?oc=5",
       "published": "Mon, 04 May 2026 07:00:00 GMT",
       "publisher": "人民日报",
       "competition": "亚太地区大学生数学建模竞赛"
@@ -296,6 +303,13 @@
       "competition": "华数杯 数学建模"
     },
     {
+      "title": "2025年第六届“华数杯”全国大学生数学建模竞赛广州城市理工学院荣获一等奖3项 - 中国网教育",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4WlYxQUtwLWxMUElhX2F6MFB5cWhyZ0o0R3pua1RfQVVaX0NWS1B5ZllWY25BZ3lEQVd3ZnNiTkNkVmRpT3pxOVpCeVRvbXphaEhSbW81c0pNSVZsY0tDTWNGZV9BbWVkQXc?oc=5",
+      "published": "Tue, 26 Aug 2025 07:00:00 GMT",
+      "publisher": "中国网教育",
+      "competition": "华数杯 数学建模"
+    },
+    {
       "title": "万元奖励博士生桃园精神传帮带——渭南桃园学校2016届学生王浩屹考取中国地质大学博士获桃园奖学金 - 华人头条",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTW1lV2h6SDc3MW9UZm82Vlgtc083TnZ5Z2ZRMDh4MGpEVUxQM1hvN1o4MXFHbVd0Q0RORDlMekFZUUMxbjByS2o4Znp3bUJmb1l4ZHBGWEw3WXVRYkxDLXQ0aHVOTTd0N0xkQ3dOU2U1LTZUSmVDRi1CWnRIbTctdWlFNUxPNTBP?oc=5",
       "published": "Wed, 26 Aug 2026 20:38:09 GMT",
@@ -310,16 +324,9 @@
       "competition": "华数杯 数学建模"
     },
     {
-      "title": "2025年第六届“华数杯”全国大学生数学建模竞赛广州城市理工学院荣获一等奖3项 - 中国网教育",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4WlYxQUtwLWxMUElhX2F6MFB5cWhyZ0o0R3pua1RfQVVaX0NWS1B5ZllWY25BZ3lEQVd3ZnNiTkNkVmRpT3pxOVpCeVRvbXphaEhSbW81c0pNSVZsY0tDTWNGZV9BbWVkQXc?oc=5",
-      "published": "Tue, 26 Aug 2025 07:00:00 GMT",
-      "publisher": "中国网教育",
-      "competition": "华数杯 数学建模"
-    },
-    {
-      "title": "他是黄天乐！选择直博的校会主席！ - 中青在线",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wWG5wMHlSdGV6N2lteU1mcS1MeVF0ck1lYWZtdkpaVFpieWlUcVpYdDRIQVpZMkVFT0hXYzdZX2tXdDZOOVhXWjNFUlNUWFI2Tk5sR3Z5S0x1MUVDT2dRazc1a191cnBxN1Uwc252NDVJdw?oc=5",
-      "published": "Thu, 16 Nov 2023 08:00:00 GMT",
+      "title": "“别人家的孩子”过暑假 看看上海师大学子囊获哪些奖项？ - 中青在线",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13QnltTWN6VnNKNkYweVIyZk1hYjdKUFRkZDlSQjJCUTY4NVZsa1VmQ282OXNtS1ZOdHdmZHFkZWJUbkFzaVdoZHQyQlZmcTdZbXpaX2loOEJrS00tb040T0FEcnlxOHRoam1meVNudl8?oc=5",
+      "published": "Fri, 27 Aug 2021 07:00:00 GMT",
       "publisher": "中青在线",
       "competition": "华数杯 数学建模"
     },
